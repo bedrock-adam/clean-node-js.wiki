@@ -2,7 +2,9 @@ Welcome to the clean-node-js wiki!
 
 DEBUG=clean-node-js:* npm start
 
-even
+create a user
+
+when a user is created, add a contact in active campaign and map the id to the user id
 
 1. The secret to great architecture
 
