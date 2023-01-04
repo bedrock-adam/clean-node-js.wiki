@@ -6,20 +6,20 @@ even
 
 1. The secret to great architecture
 
-   *. tests/
-   *. services/
-   *. errors/
+   * tests/
+   * services/
+   * errors/
 
-   *. events/
-   *. event-handlers/
-   *. event-handler.js
+   * events/
+   * event-handlers/
+   * event-handler.js
 
 Additional folders
 
-   *. models
-   *. migrations
-   *. routes
-   *. scripts
+   * models
+   * migrations
+   * routes
+   * scripts
 
 1. curl https://github.com/bedrock-adam/clean-code-js
 
